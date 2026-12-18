@@ -167,6 +167,7 @@
 * [OpenRAM](https://github.com/VLSIDA/OpenRAM.git) - An open-source static random access memory (SRAM) compiler\
 * [Slang](https://github.com/MikePopoloski/slang.git) - SystemVerilog compiler and language services
 * [Slang-server](https://github.com/hudson-trading/slang-server.git) - A SystemVerilog language server based on the Slang library.
+* [SILICONPILOT](https://github.com/nazeeh111/SILICONPILOT) - Compiles small neural classifiers into inspectable fixed-point Verilog with verification checks and recorded Lattice ECP5 synthesis metrics.
 
 #### Peoples
 * [Artin Isagholian](https://github.com/0xArt)
